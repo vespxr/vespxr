@@ -7,14 +7,6 @@
 - My sense of smell is borderline canine.
 - Got infected with the Neovim bug thanks to my colleagues and [ThePrimeagen](https://www.youtube.com/@ThePrimeagen).
 
-### Languages
+### Languages and Tools
 
-![Languages](https://skillicons.dev/icons?i=c,java,lua)
-
-### Technologies
-
-![Technologies](https://skillicons.dev/icons?i=html,css,bootstrap)
-
-### Tools
-
-![Tools](https://skillicons.dev/icons?i=git,bash,neovim,idea)
+![Languages and Tools](https://skillicons.dev/icons?i=c,java,lua,linux,git,bash,neovim,azure)
