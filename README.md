@@ -1,4 +1,4 @@
-## Software Engineer ✌🏽
+## Software Engineering ✌🏽
 
 > [!NOTE]
 > **Focused on** systems programming, Java development, and building software that advances European technological sovereignty.
