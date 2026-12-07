@@ -1,7 +1,7 @@
 ## Software Engineering ✌🏽
 
 > [!NOTE]
-> **Focused on** systems programming, Java development, and building software that advances European technological sovereignty.
+> **Focused on** Systems programming, Java development, and building innovative software that strengthens Europe's technology ecosystem and global competitiveness.
 
 ### Fun Facts
 - My sense of smell is borderline canine.
