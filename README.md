@@ -10,4 +10,4 @@
 
 ### Languages and Tools
 
-![Languages and Tools](https://skillicons.dev/icons?i=java,c,lua,linux,git,bash,neovim,azure)
+![Languages and Tools](https://skillicons.dev/icons?i=c,java,lua,linux,git,bash,neovim,azure)
