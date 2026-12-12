@@ -1,7 +1,7 @@
 ## Software Engineering ✌🏽
 
 > [!NOTE]
-> **Focused on** building software that strengthens Europe's technology ecosystem and global competitiveness.
+> **Focused on** systems programming & building software that strengthens Europe's technology ecosystem and global competitiveness.
 
 ### Fun Facts
 - My sense of smell is borderline canine.
