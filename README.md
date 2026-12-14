@@ -4,9 +4,9 @@
 > **Focused on** systems programming & building software that strengthens Europe's technology ecosystem and global competitiveness.
 
 ### Fun Facts
+- I use vim, btw.
 - My sense of smell is borderline canine.
 - I have a strong inclination for the French language. Trilingual in progress… 🟩⬜⬜⬜⬜⬜
-- Caught the Neovim bug thanks to my colleagues and [ThePrimeagen](https://www.youtube.com/@ThePrimeagen).
 
 ### Languages and Tools
 
